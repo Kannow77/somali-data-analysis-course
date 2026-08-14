@@ -1,0 +1,32 @@
+transaction_id,sale_date,branch,city,product,category,quantity,unit_price_usd,unit_cost_usd,payment_method,returned
+TX001,2026-01-02,Bakaaro,Mogadishu,Rice 5kg,Food,3,8.50,6.20,Mobile Money,False
+TX002,2026-01-02,Hodan,Mogadishu,Cooking Oil 1L,Food,5,3.20,2.40,Cash,False
+TX003,2026-01-03,Hargeisa Center,Hargeisa,Notebook,Stationery,8,1.50,0.80,Mobile Money,False
+TX004,2026-01-03,Bakaaro,Mogadishu,LED Bulb,Electronics,4,4.00,2.60,Mobile Money,False
+TX005,2026-01-04,Garowe Main,Garowe,Tea 500g,Food,2,4.50,3.10,Cash,False
+TX006,2026-01-05,Hodan,Mogadishu,Phone Charger,Electronics,3,7.00,4.20,Mobile Money,True
+TX007,2026-01-05,Hargeisa Center,Hargeisa,Pen Pack,Stationery,6,2.00,1.10,Cash,False
+TX008,2026-01-06,Garowe Main,Garowe,Rice 5kg,Food,4,8.50,6.20,Mobile Money,False
+TX009,2026-01-07,Bakaaro,Mogadishu,Soap Pack,Household,7,3.00,1.90,Mobile Money,False
+TX010,2026-01-08,Hodan,Mogadishu,Water 1.5L,Beverages,12,0.80,0.45,Cash,False
+TX011,2026-01-09,Hargeisa Center,Hargeisa,Cooking Oil 1L,Food,6,3.20,2.40,Mobile Money,False
+TX012,2026-01-10,Garowe Main,Garowe,Notebook,Stationery,5,1.50,0.80,Cash,False
+TX013,2026-01-11,Bakaaro,Mogadishu,Phone Charger,Electronics,2,7.00,4.20,Mobile Money,False
+TX014,2026-01-12,Hodan,Mogadishu,Tea 500g,Food,5,4.50,3.10,Mobile Money,False
+TX015,2026-01-13,Hargeisa Center,Hargeisa,LED Bulb,Electronics,3,4.00,2.60,Cash,True
+TX016,2026-02-01,Garowe Main,Garowe,Soap Pack,Household,8,3.00,1.90,Mobile Money,False
+TX017,2026-02-02,Bakaaro,Mogadishu,Water 1.5L,Beverages,15,0.80,0.45,Mobile Money,False
+TX018,2026-02-03,Hodan,Mogadishu,Rice 5kg,5,Food,8.50,6.20,Cash,False
+TX019,2026-02-04,Hargeisa Center,Hargeisa,Tea 500g,Food,4,4.50,3.10,Mobile Money,False
+TX020,2026-02-05,Garowe Main,Garowe,Pen Pack,Stationery,7,2.00,1.10,Cash,False
+TX021,2026-02-06,Bakaaro,Mogadishu,Cooking Oil 1L,Food,7,3.20,2.40,Mobile Money,False
+TX022,2026-02-07,Hodan,Mogadishu,Notebook,Stationery,9,1.50,0.80,Mobile Money,False
+TX023,2026-02-08,Hargeisa Center,Hargeisa,Soap Pack,Household,6,3.00,1.90,Cash,False
+TX024,2026-02-09,Garowe Main,Garowe,Phone Charger,Electronics,4,7.00,4.20,Mobile Money,True
+TX025,2026-02-10,Bakaaro,Mogadishu,LED Bulb,Electronics,5,4.00,2.60,Cash,False
+TX026,2026-02-11,Hodan,Mogadishu,Water 1.5L,Beverages,18,0.80,0.45,Mobile Money,False
+TX027,2026-02-12,Hargeisa Center,Hargeisa,Rice 5kg,Food,3,8.50,6.20,Mobile Money,False
+TX028,2026-02-13,Garowe Main,Garowe,Cooking Oil 1L,Food,5,3.20,2.40,Cash,False
+TX029,2026-02-14,Bakaaro,Mogadishu,Notebook,Stationery,10,1.50,0.80,Mobile Money,False
+TX030,2026-02-15,Hodan,Mogadishu,Soap Pack,Household,9,3.00,1.90,Cash,False
+
