@@ -1,10 +1,10 @@
 # Analysis Brief
 
-## Cinwaanka
+## Title
 
 ## Business problem
 
-## Stakeholder iyo go'aanka uu qaadanayo
+## Stakeholder and the decision they need to make
 
 ## Analytical questions
 
@@ -12,19 +12,19 @@
 2.
 3.
 
-## Metrics iyo definitions
+## Metrics and definitions
 
-| Metric | Definition | Sababta uu muhiim u yahay |
+| Metric | Definition | Why it matters |
 |---|---|---|
 | | | |
 
-## Data loo baahan yahay
+## Required data
 
-## Scope iyo period
+## Scope and reporting period
 
 ## Assumptions
 
-## Risks, ethics iyo limitations
+## Risks, ethics, and limitations
 
 ## Expected deliverable
 

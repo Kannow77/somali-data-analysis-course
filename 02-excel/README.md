@@ -1,27 +1,27 @@
-# Qaybta Excel
+# Excel Section
 
-## Casharrada
+## Lessons
 
-1. Tables, freeze panes, sorting iyo filtering
-2. Data types, duplicates, blanks iyo validation
-3. Text functions: TRIM, CLEAN, LEFT, RIGHT, TEXTSPLIT
-4. Logical functions: IF, IFS, AND, OR, IFERROR
-5. Aggregation: SUMIFS, COUNTIFS, AVERAGEIFS
-6. Date functions: YEAR, MONTH, EOMONTH, NETWORKDAYS
-7. XLOOKUP iyo lookup tables
-8. PivotTables, PivotCharts iyo slicers
-9. Dashboard layout iyo quality checks
+1. Tables, freeze panes, sorting, and filtering
+2. Data types, duplicates, blanks, and validation
+3. Text functions: TRIM, CLEAN, LEFT, RIGHT, and TEXTSPLIT
+4. Logical functions: IF, IFS, AND, OR, and IFERROR
+5. Aggregation: SUMIFS, COUNTIFS, and AVERAGEIFS
+6. Date functions: YEAR, MONTH, EOMONTH, and NETWORKDAYS
+7. XLOOKUP and lookup tables
+8. PivotTables, PivotCharts, and slicers
+9. Dashboard layout and quality checks
 
 ## Excel project
 
-Isticmaal `datasets/dukaan-sales/dukaan_sales.csv`:
+Use `datasets/retail-sales/retail_sales.csv` to:
 
-- sax quality issue-ka ku jira TX018;
-- samee columns Revenue, Cost, Profit iyo Margin %;
-- samee PivotTable revenue/profit by city and category;
-- samee monthly trend iyo top-five products;
-- ku dar slicers city, category iyo payment method;
-- qor 3 insights iyo 2 recommendations.
+- correct the data-quality issue in TX018;
+- create Revenue, Cost, Profit, and Margin % columns;
+- build a PivotTable showing revenue and profit by city and category;
+- create a monthly trend and top-five-products chart;
+- add slicers for city, category, and payment method;
+- write three insights and two recommendations.
 
-Deliverable: `dukaan_sales_dashboard.xlsx` iyo hal-page management summary.
+Deliverables: `retail_sales_dashboard.xlsx` and a one-page management summary.
 

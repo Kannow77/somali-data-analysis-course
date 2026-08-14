@@ -1,16 +1,16 @@
-# Qaybta SQL
+# SQL Section
 
-SQL waxaa loo bartaa su'aalo ganacsi, ma aha syntax la xafido.
+SQL is taught through business questions, not by memorizing syntax.
 
-## Learning order
+## Learning sequence
 
 `SELECT` → `WHERE` → `ORDER BY` → `CASE` → aggregation → `GROUP BY` → joins → subqueries → CTEs → window functions.
 
-## Project deliverable
+## Project deliverables
 
-- database table leh constraints;
-- ugu yaraan 15 documented queries;
-- answers ku saabsan revenue, profit, returns, branches iyo product ranking;
-- SQL quality checks;
-- one-page insight memo.
+- A database table with appropriate constraints
+- At least 15 documented queries
+- Answers about revenue, profit, returns, branches, and product rankings
+- SQL data-quality checks
+- A one-page insight memo
 

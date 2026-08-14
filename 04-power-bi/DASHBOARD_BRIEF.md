@@ -1,19 +1,19 @@
-# Power BI Dashboard Brief: Dukaan Performance
+# Power BI Dashboard Brief: Retail Performance
 
 ## Audience
 
-Mulkiilaha iyo branch managers.
+The business owner and branch managers.
 
-## Go'aamada dashboard-ku taageerayo
+## Decisions supported by the dashboard
 
-- Stock-gee la kordhinayaa ama la dhimayaa?
-- Laantee u baahan investigation?
-- Category-gee revenue leh laakiin margin hooseeya?
-- Return rate-ku xaggee ayuu ka sarreeyaa?
+- Which inventory should be increased or reduced?
+- Which branch requires further investigation?
+- Which categories generate revenue but have low margins?
+- Where is the return rate highest?
 
 ## Data model
 
-Bilow hal cleaned sales table. Markuu course-ku horumaro u kala saar:
+Begin with one cleaned sales table. In later lessons, separate it into:
 
 - FactSales
 - DimDate
@@ -36,12 +36,12 @@ Return Rate % = DIVIDE(CALCULATE([Transactions], FactSales[returned] = TRUE()), 
 1. Executive Overview
 2. Branch Performance
 3. Product and Category Analysis
-4. Data Quality / Definitions
+4. Data Quality and Metric Definitions
 
 ## Design rules
 
-- Hal page hal su'aal weyn ha ka jawaabo.
-- KPI cards ha lahaadaan context iyo period.
-- Colors-ku macne ha yeeshaan; red ha noqon decoration.
-- Titles-ku ha sheegaan finding, sida “Mogadishu drives 52% of revenue,” marka data-gu taageero.
+- Each page should answer one main question.
+- KPI cards need context and a reporting period.
+- Colors should communicate meaning; red should not be decoration.
+- When supported by the data, titles should state findings—for example, “Mogadishu generates 52% of revenue.”
 
