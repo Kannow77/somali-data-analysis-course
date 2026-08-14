@@ -1,17 +1,17 @@
 # Statistics for Data Analysts
 
-Qaybtani waxay baraysaa statistics-ka analyst-ku maalin kasta u baahan yahay:
+This section teaches the statistics that analysts use regularly:
 
-- mean, median, mode iyo goorta mid kasta la isticmaalo;
-- range, variance, standard deviation iyo IQR;
-- percentiles iyo distributions;
-- samples, population iyo sampling bias;
+- mean, median, mode, and when each is appropriate;
+- range, variance, standard deviation, and IQR;
+- percentiles and distributions;
+- samples, populations, and sampling bias;
 - confidence intervals;
-- correlation vs causation;
+- correlation versus causation;
 - A/B testing fundamentals;
-- sida uncertainty loogu sharaxo stakeholder aan technical ahayn.
+- communicating uncertainty to a non-technical stakeholder.
 
-## Somali example
+## Real-world example
 
-Haddii celceliska delivery time uu yahay 35 daqiiqo laakiin median-ku yahay 22, outliers ayaa average-ka kor u qaaday. Analyst-ku waa inuu tusaa distribution-ka, ma aha inuu hal number ku ekaado.
+Suppose the average delivery time is 35 minutes while the median is 22 minutes. A few extreme delays may be pulling the average upward. The analyst should show the distribution instead of reporting only one number.
 

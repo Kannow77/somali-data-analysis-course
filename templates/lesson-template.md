@@ -1,14 +1,14 @@
-# Cashar: [Cinwaan]
+# Lesson: [Title]
 
-## Ujeeddooyinka
+## Learning objectives
 
-## Su'aasha maanta
+## Today’s question
 
-## Fikradda muhiimka ah
+## Core concept
 
-## Tusaale Soomaaliyeed
+## Real-world example
 
-## Macallinku sameeyo
+## Instructor demonstration
 
 ## Guided practice
 

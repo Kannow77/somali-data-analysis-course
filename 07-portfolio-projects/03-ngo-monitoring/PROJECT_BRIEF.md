@@ -1,6 +1,6 @@
 # Capstone 3: NGO Program Monitoring
 
-Ardaygu wuxuu barbar dhigaa targets iyo actual beneficiaries, completion rate, region performance, budget utilization iyo data completeness.
+Learners compare targets with actual beneficiaries, completion rates, regional performance, budget utilization, and data completeness.
 
-Deliverables: data-quality log, KPI dictionary, Excel/Power BI dashboard, narrative report iyo recommendations. Xogta beneficiaries-ka waa synthetic; personal identifiers lama isticmaalayo.
+Deliverables: data-quality log, KPI dictionary, Excel or Power BI dashboard, narrative report, and recommendations. Beneficiary data must be synthetic; personal identifiers are not permitted.
 

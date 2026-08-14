@@ -1,77 +1,77 @@
-# Falanqaynta Xogta: Koorso Soomaali ah
+# Practical Data Analysis Course
 
-Koorso Data Analysis oo ardayga Soomaaliyeed ka qaadaysa **eber ilaa portfolio shaqo lagu dalban karo**. Casharradu waxay isku xiraan fikirka analyst-ka, Excel, SQL, Power BI, Python, statistics iyo real-world projects ku salaysan xaalado Soomaaliya laga fahmi karo.
+A beginner-friendly course that takes learners from **zero experience to a job-ready data analytics portfolio**. It connects analytical thinking, Excel, SQL, Power BI, Python, statistics, and realistic projects based on familiar business and community scenarios.
 
-## Waxa koorsadan ka duwan
+## What makes this course different?
 
-- Af-Soomaali cad; technical terms-ka English-ka ahna waa la sharxayaa.
-- Hal business case ayaa qalab kasta lagu dabaqayaa si ardaygu u fahmo xiriirkooda.
-- Cashar kasta wuxuu leeyahay: ujeeddo, sharaxaad, tusaale, guided practice, assignment iyo deliverable.
-- Mashruucyadu waxay ku saabsan yihiin dukaan, mobile money, NGO monitoring, waxbarasho iyo adeegyo maxalli ah.
-- Waxaa xoogga la saarayaa insight iyo decision-making, ma aha buttons iyo syntax oo keliya.
+- Uses clear, accessible English and explains technical terms when they first appear.
+- Applies the same business case across multiple tools so learners understand how the tools work together.
+- Every lesson includes an objective, explanation, real-world example, guided practice, assignment, and measurable deliverable.
+- Projects cover retail, mobile money, NGO monitoring, education, and local service operations.
+- Focuses on insights and decisions—not only buttons, formulas, or syntax.
 
-## Halkee laga bilaabayaa?
+## Where should a learner begin?
 
-Casharka koowaad waa **“Data Analysis waa maxay, maxaase muhiim ka dhigaya?”** Ardaygu waa inuu marka hore barto sida su'aal aan caddayn loogu beddelo su'aal xog lagu jawaabi karo. Tool-ka waxaa la bartaa kadib marka la fahmo dhibaatada.
+The first lesson is **“What is Data Analysis, and Why Does It Matter?”** Learners first practice turning an unclear problem into a question that data can answer. Tools come after the problem is understood.
 
-Bilow: [`00-bilow-halkan/01-data-analysis-waa-maxay.md`](00-bilow-halkan/01-data-analysis-waa-maxay.md)
+Start here: [`00-start-here/01-what-is-data-analysis.md`](00-start-here/01-what-is-data-analysis.md)
 
 ## Learning path
 
-| Qaybta | Mawduuca | Natiijada ardayga |
+| Section | Topic | Learner outcome |
 |---|---|---|
-| 0 | Bilow halkan | Faham analyst-ka, workflow-ga iyo anshaxa xogta |
-| 1 | Aasaaska xogta | Rows, columns, data types, quality iyo KPIs |
-| 2 | Excel | Cleaning, formulas, lookups, PivotTables iyo dashboard |
-| 3 | SQL | SELECT ilaa joins, CTEs iyo window functions |
-| 4 | Power BI | Power Query, model, DAX, visuals iyo storytelling |
-| 5 | Python | pandas, cleaning, EDA, visualization iyo automation |
-| 6 | Statistics | Center, spread, sampling, correlation iyo uncertainty |
-| 7 | Portfolio | End-to-end projects iyo presentation |
+| 0 | Start Here | Understand the analyst role, workflow, and data ethics |
+| 1 | Data Foundations | Understand rows, columns, data types, data quality, metrics, and KPIs |
+| 2 | Excel | Clean data, use formulas, build PivotTables, and create a dashboard |
+| 3 | SQL | Query databases using filters, aggregations, joins, CTEs, and window functions |
+| 4 | Power BI | Use Power Query, data modeling, DAX, visuals, and storytelling |
+| 5 | Python | Use pandas for cleaning, EDA, visualization, and automation |
+| 6 | Statistics | Understand center, spread, sampling, correlation, and uncertainty |
+| 7 | Portfolio | Complete and present end-to-end projects |
 
-## Qaabka cashar kasta
+## Standard lesson structure
 
-1. **Su'aasha maanta** — maxay tahay dhibaatada la xallinayo?
-2. **Fikradda muhiimka ah** — explanation gaaban oo Somali ah.
-3. **Real-world example** — tusaale ganacsi ama adeeg Soomaaliyeed.
-4. **Macallinku sameeyo** — live demonstration.
-5. **Ardaygu la sameeyo** — guided practice.
-6. **Ardaygu keligiis sameeyo** — independent challenge.
-7. **Deliverable** — file, query, chart ama memo la qiimeyn karo.
-8. **Reflection** — maxaa la ogaaday, maxaase go'aan laga gaari karaa?
+1. **Today’s question** — What problem are we solving?
+2. **Core concept** — A short, plain-English explanation.
+3. **Real-world example** — A familiar business or community scenario.
+4. **Instructor demonstration** — A step-by-step example.
+5. **Guided practice** — Learners complete the task with support.
+6. **Independent challenge** — Learners solve a similar task alone.
+7. **Deliverable** — A file, query, chart, or memo that can be assessed.
+8. **Reflection** — What did we learn, and what decision could it support?
 
 ## Capstone projects
 
-- **Dukaan Sales Performance:** sales, profit, products, branches iyo payment methods.
-- **Mobile-Money Operations:** transaction trends, failed transactions iyo agent performance.
-- **NGO Program Monitoring:** beneficiaries, regions, targets, completion iyo budget tracking.
-- **Education Dashboard:** attendance, exam performance iyo student-support indicators.
+- **Retail Sales Performance:** Revenue, profit, products, branches, and payment methods.
+- **Mobile-Money Operations:** Transaction trends, failures, and agent performance.
+- **NGO Program Monitoring:** Beneficiaries, regions, targets, completion, and budget tracking.
+- **Education Dashboard:** Attendance, exam performance, and student-support indicators.
 
-## Tools
+## Tools covered
 
-- Excel: quick analysis, cleaning, formulas iyo PivotTables
-- SQL: database querying iyo reproducible business logic
-- Power BI: data modeling, DAX iyo interactive dashboards
-- Python: large-data cleaning, EDA, automation iyo advanced analysis
-- Git/GitHub: version control iyo portfolio publication
+- **Excel:** Quick analysis, cleaning, formulas, and PivotTables
+- **SQL:** Database querying and repeatable business logic
+- **Power BI:** Data modeling, DAX, and interactive dashboards
+- **Python:** Complex cleaning, EDA, automation, and larger datasets
+- **Git and GitHub:** Version control, documentation, and portfolio publishing
 
-## Course standard
+## Completion standard
 
-Ardaygu koorsada ma dhammaynayo isagoo video keliya daawaday. Wuxuu dhammaynayaa marka uu soo bandhigi karo:
+A learner does not complete this course by only watching lessons. Each learner must produce:
 
-- business question cad
-- cleaned dataset iyo data dictionary
-- reproducible analysis
-- dashboard ama visual report
-- saddex insights oo evidence leh
-- laba recommendations oo la fulin karo
-- limitations iyo next steps
+- a clear business question;
+- a cleaned dataset and data dictionary;
+- a reproducible analysis;
+- a dashboard or visual report;
+- three evidence-based insights;
+- two practical recommendations;
+- documented limitations and next steps.
 
-## Xaaladda repo-ga
+## Repository status
 
-Qaybta bilowga iyo mashruuca koowaad waa la diyaariyey. Qaybaha Excel, SQL, Power BI iyo Python waxay ku socdaan isla dataset-ka `dukaan_sales.csv`, taas oo macallinka u sahlaysa inuu muujiyo hal dhibaato oo qalab kala duwan lagu xallinayo.
+The orientation section and first teaching project are available. Excel, SQL, Power BI, and Python use the same `retail_sales.csv` dataset, allowing instructors to demonstrate how one business problem can be solved with different tools.
 
-## Qoraaga
+## Author
 
-Omarijbaril — Somali Data Analysis learning project.
+Omarijbaril — Data Analysis education and portfolio project.
 

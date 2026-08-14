@@ -1,6 +1,6 @@
 # Capstone 2: Mobile-Money Agent Operations
 
-Ardaygu wuxuu falanqaynayaa transaction volume, failed transactions, peak hours, agent performance iyo customer-support complaints. Dataset-ku waa inuu noqdaa synthetic ama si buuxda loo anonymize-gareeyey; telefoon, magac iyo account ID dhab ah lama oggola.
+Learners analyze transaction volume, failed transactions, peak hours, agent performance, and customer-support complaints. The dataset must be synthetic or fully anonymized. Real names, phone numbers, and account identifiers are not permitted.
 
-Deliverables: SQL analysis, Power BI dashboard, anomaly report iyo operational recommendations.
+Deliverables: SQL analysis, Power BI dashboard, anomaly report, and operational recommendations.
 

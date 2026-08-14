@@ -45,4 +45,3 @@ ORDER BY category, revenue_rank;
 -- B. Compare Cash and Mobile Money revenue.
 -- C. Calculate month-over-month revenue growth.
 -- D. Find low-margin products and recommend an action.
-

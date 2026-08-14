@@ -1,28 +1,28 @@
-# Qaybta Python for Data Analysis
+# Python for Data Analysis
 
-## Casharrada
+## Lessons
 
 1. Python essentials for analysts
 2. NumPy fundamentals
-3. pandas loading and inspection
+3. Loading and inspecting data with pandas
 4. Cleaning and validation
-5. Grouping, merging and reshaping
-6. EDA with pandas
+5. Grouping, merging, and reshaping
+6. Exploratory data analysis with pandas
 7. Matplotlib and Seaborn
 8. Reusable functions and automation
 9. Exporting cleaned data and reports
 
 ## Project
 
-Ku samee `dukaan_sales.csv` reproducible notebook:
+Create a reproducible notebook using `retail_sales.csv`:
 
-- schema validation;
-- correction log for TX018;
-- derived revenue/cost/profit metrics;
-- EDA by city, branch, category, product and payment method;
-- at least four purposeful charts;
-- three evidence-based insights;
-- two recommendations and limitations.
+- validate the schema;
+- create a correction log for TX018;
+- calculate revenue, cost, profit, and margin metrics;
+- perform EDA by city, branch, category, product, and payment method;
+- include at least four purposeful charts;
+- write three evidence-based insights;
+- provide two recommendations and document limitations.
 
-Notebook-ku waa inuu top-to-bottom u shaqeeyaa isagoo aan manual edits u baahnayn.
+The notebook must run from top to bottom without manual edits.
 
